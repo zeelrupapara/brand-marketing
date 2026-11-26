@@ -440,7 +440,6 @@ em { font-style: normal; color: var(--blue); }
 .article-tile picture { overflow: hidden; border-radius: 14px; margin-bottom: 8px; box-shadow: 0 20px 40px -28px rgba(11,35,68,.35); }
 .article-tile img { aspect-ratio: 16 / 10; object-fit: cover; transition: transform .5s; }
 .article-tile:hover img { transform: scale(1.03); }
-.article-tile time { color: var(--text-3); font-size: 13.5px; }
 .article-tile h3 { font-size: 1.25rem; transition: color .2s; }
 .article-tile:hover h3 { color: var(--blue); }
 .article-tile p { color: var(--text-2); font-size: 15.5px; line-height: 1.6; }
@@ -479,8 +478,7 @@ footer .bottom nav a:hover { color: var(--navy); }
 .articles-index { padding-top: 0; }
 .articles-index .article-list { margin-top: 0; }
 .article-list { list-style: none; margin-top: 24px; border-top: 1px solid var(--line); }
-.article-card { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 6px clamp(24px, 4vw, 56px); padding: 28px 0; border-bottom: 1px solid var(--line); }
-.article-card time { color: var(--text-3); font-size: 14px; padding-top: 6px; }
+.article-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px clamp(24px, 4vw, 56px); padding: 28px 0; border-bottom: 1px solid var(--line); }
 .article-card h3 { font-size: clamp(1.4rem, 2vw, 1.8rem); }
 .article-card h3 a:hover { color: var(--blue); }
 .article-card p { margin-top: 8px; max-width: 42em; color: var(--text-2); font-size: 16px; }
