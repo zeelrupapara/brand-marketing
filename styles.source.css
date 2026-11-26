@@ -1816,20 +1816,11 @@ footer small {
 
 .article-card {
   display: grid;
-  grid-template-columns: minmax(110px, auto) minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: clamp(16px, 3vw, 56px);
   align-items: baseline;
   padding: clamp(28px, 4vw, 40px) 0;
   border-bottom: 1px solid var(--line);
-}
-
-.article-card time {
-  color: var(--gold-text);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  white-space: nowrap;
 }
 
 .article-card h3 {
